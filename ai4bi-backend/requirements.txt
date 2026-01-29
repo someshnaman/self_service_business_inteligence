@@ -1,0 +1,41 @@
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# Azure OpenAI
+openai==1.12.0
+
+# Azure Services
+azure-identity==1.15.0
+azure-keyvault-secrets==4.7.0
+azure-search-documents==11.4.0
+
+# Snowflake
+snowflake-connector-python==4.2.0
+
+# Data Processing
+pandas==2.1.4
+
+# Caching
+redis==5.0.1
+
+# SQL Parsing
+sqlparse==0.4.4
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.26.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+PyJWT==2.10.1
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+
+# Logging
+loguru==0.7.2
