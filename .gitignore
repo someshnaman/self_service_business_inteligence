@@ -1,60 +1,61 @@
-# Python
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+ENV/
+.pnp/
+.pnp.js
+
+# Build and Output
+dist/
+build/
+.next/
+out/
+*.egg-info/
+*.egg
+.installed.cfg
+
+# Python bits
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
 
-# Virtual environments
-venv/
-ENV/
-env/
-.venv/
-
-# Environment variables
+# Environment and Secrets
 .env
 .env.local
 .env.*.local
+*.key
+*.pem
+snowflake_credentials.json
 
-# IDE
+# IDEs and Tools
 .vscode/
 .idea/
+.agent/
+.agents/
+.claude/
+.gemini/
 *.swp
 *.swo
 *~
+.python-version
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and Tests
 *.log
 logs/
-
-# Test files
+coverage/
+.tox/
+.pytest_cache/
 test_*.py
 *_test.py
 
-# Snowflake
-snowflake_credentials.json
-
-# Azure
+# Azure/Security certificates
 *.pfx
 *.cer
